@@ -54,6 +54,27 @@
           "U100000000000001"
         ]
       }
+    },
+    {
+      "name": "UniUni GV (18)",
+      "id": "uniuni_gv",
+      "regex": [
+        "\\s*G\\s*V\\s*(?<SerialNumber>([0-9]\\s*){2}C\\s*A\\s*[A-Z]\\s*[0-9]\\s*[A-Z]\\s*([0-9]\\s*){9})\\s*"
+      ],
+      "validation": {},
+      "test_numbers": {
+        "valid": [
+          "GV26CAA0U000000001",
+          "GV25CAB1T000000002"
+        ],
+        "invalid": [
+          "GV26USA0U000000001",
+          "GV26CAA0U00000001",
+          "GV26CAA0U0000000001",
+          "GV26CA00U000000001",
+          "GV020024099GB"
+        ]
+      }
     }
   ]
 }
