@@ -1,0 +1,26 @@
+{
+  "name": "DoorDash",
+  "courier_code": "doordash",
+  "tracking_numbers": [
+    {
+      "name": "DoorDash (17)",
+      "id": "doordash_17",
+      "regex": [
+        "\\s*(?<SerialNumber>D\\s*D\\s*(?=([0-9A-F]\\s*){0,14}[G-Z])([0-9A-Z]\\s*){15})\\s*"
+      ],
+      "validation": {},
+      "test_numbers": {
+        "valid": [
+          "DDG00000000000000",
+          "DD0000000000000Z1"
+        ],
+        "invalid": [
+          "DD00000000000000A",
+          "DDG0000000000000",
+          "DDG000000000000000",
+          "DXG00000000000000"
+        ]
+      }
+    }
+  ]
+}

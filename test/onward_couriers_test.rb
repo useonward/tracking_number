@@ -32,6 +32,7 @@ class OnwardCouriersTest < Minitest::Test
   should "detect lowercase numbers and numbers upstream already recognizes" do
     {
       "abcdef00000000001" => :veho,
+      "dd0000000000000a1" => :veho,
       "GM0000000000000001" => :dhl_ecommerce,
       "61299998820821171811" => :fedex,
       "GFUS00000000000001" => :gofo,
