@@ -1,0 +1,27 @@
+{
+  "name": "Aramex New Zealand",
+  "courier_code": "aramex_nz",
+  "tracking_numbers": [
+    {
+      "name": "Aramex New Zealand",
+      "id": "aramex_nz",
+      "regex": [
+        "\\s*(?<SerialNumber>M\\s*X\\s*([0-9]\\s*){10})\\s*"
+      ],
+      "validation": {},
+      "test_numbers": {
+        "valid": [
+          "MX0000000000",
+          "MX9999999999"
+        ],
+        "invalid": [
+          "MX000000000",
+          "MX00000000000",
+          "MXA000000000",
+          "MY0000000000",
+          "XM0000000000"
+        ]
+      }
+    }
+  ]
+}
