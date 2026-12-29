@@ -1,3 +1,3 @@
 module TrackingNumber
-  VERSION = "3.0.0.9"
+  VERSION = "3.0.0.10"
 end
